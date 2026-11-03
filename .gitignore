@@ -1,3 +1,11 @@
 __pycache__/
 *.pyc
 .env
+
+# Testing / build artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
